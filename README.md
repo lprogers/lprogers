@@ -1,6 +1,6 @@
 # Hi, I'm Leeyen Rogers 👋
 
-**Senior Product Manager | Payments, Growth, Platform Products & Enterprise B2B SaaS**
+**Senior Product Manager | Fintech, Growth, Platform Products & Enterprise B2B SaaS**
 
 I'm a San Francisco–based product leader with 10+ years of experience building and scaling products across **fintech, payments, SaaS, marketplaces, consumer platforms, and enterprise B2B**.
 
